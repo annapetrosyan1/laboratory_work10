@@ -1,0 +1,339 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+h1, h2, h3, h5 {
+    font-family: 'Ubuntu', sans-serif;
+    margin-bottom: 15px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* 1. Брейкпоинт: До 768px */
+
+.header {
+    background-color: #007bff;
+    color: #fff;
+    padding: 30px 0 50px;
+    text-align: center;
+}
+
+.header .logo {
+    max-width: 120px;
+    margin-bottom: 30px;
+}
+
+.header .wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.header .box {
+    text-align: center;
+}
+
+.header .title {
+    font-size: 2.2em;
+    font-weight: 700;
+}
+
+.header .title_span {
+    display: block;
+    font-size: 1.8em;
+    font-weight: 700;
+    color: #ffc107;
+    margin-bottom: 20px;
+}
+
+.header .offer_text {
+    font-size: 1em;
+    margin-bottom: 30px;
+    padding: 0 10px;
+}
+
+.header .btn {
+    display: inline-block;
+    background-color: #ffc107;;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+
+.header .btn:hover {
+    background-color: #218838;
+}
+
+.header .phone-picture {
+    max-width: 80%;
+    height: auto;
+    margin-top: 20px;
+}
+
+.expect {
+    padding: 50px 0;
+    background-color: #fff;
+    text-align: center;
+}
+
+.expect .form-title {
+    font-size: 2em;
+    color: #007bff;
+    margin-bottom: 40px;
+}
+
+.expect .card-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+}
+
+.expect .card {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 25px;
+    width: 90%;
+    max-width: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.expect .card:hover {
+    transform: translateY(-5px);
+}
+
+.expect .card-pic {
+    max-width: 80px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.expect .card-title {
+    font-size: 1.3em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.expect .card-text {
+    font-size: 0.95em;
+    color: #666;
+}
+
+/* Form Block */
+.form-block {
+    background-color: #e9ecef;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.form-block .form {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 30px;
+    width: 90%;
+    max-width: 450px;
+    margin: 0 auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.form-block .form-title {
+    font-size: 1.8em;
+    color: #007bff;
+    margin-bottom: 30px;
+}
+
+.form-block input[type="text"],
+.form-block input[type="email"],
+.form-block input[type="tel"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.form-block input::placeholder {
+    color: #6c757d;
+}
+
+.form-block .submit-btn {
+    background-color: #007bff;
+    color: #fff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+
+.form-block .submit-btn:hover {
+    background-color: #0056b3;
+}
+
+.footer {
+    background-color: #343a40;
+    color: #fff;
+    padding: 25px 0;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+/* 2. Брейкпоинт: от 769px до 992px */
+
+@media (min-width: 769px) and (max-width: 992px) {
+    .header .logo {
+        max-width: 150px;
+    }
+
+    .header .wrapper {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+        align-items: flex-start;
+    }
+
+    .header .box {
+        width: 50%;
+        text-align: left;
+    }
+
+    .header .phone-picture {
+        max-width: 40%;
+        margin-top: 0;
+    }
+
+    .header .title {
+        font-size: 2.8em;
+    }
+
+    .header .title_span {
+        font-size: 2.2em;
+    }
+
+    .header .offer_text {
+        font-size: 1.1em;
+        padding: 0;
+    }
+
+    .expect .card-wrapper {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .expect .card {
+        width: 45%;
+    }
+
+    .form-block .form {
+        max-width: 550px;
+    }
+}
+
+/* 3. Брейкпоинт: от 993px и выше */
+
+@media (min-width: 993px) {
+    .header {
+        padding: 50px 0 80px;
+    }
+
+    .header .logo {
+        max-width: 180px;
+        margin-bottom: 50px;
+    }
+
+    .header .wrapper {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 50px;
+    }
+
+    .header .box {
+        width: 50%;
+        text-align: left;
+    }
+
+    .header .title {
+        font-size: 3.5em;
+    }
+
+    .header .title_span {
+        font-size: 3em;
+    }
+
+    .header .offer_text {
+        font-size: 1.2em;
+    }
+
+    .header .phone-picture {
+        max-width: 45%;
+    }
+
+    .expect {
+        padding: 80px 0;
+    }
+
+    .expect .form-title {
+        font-size: 2.5em;
+    }
+
+    .expect .card-wrapper {
+        flex-direction: row;
+        justify-content: space-around;
+        gap: 30px;
+    }
+
+    .expect .card {
+        width: 30%;
+        max-width: none;
+    }
+
+    .form-block {
+        padding: 80px 0;
+    }
+
+    .form-block .form {
+        max-width: 600px;
+    }
+
+    .form-block input[type="text"],
+    .form-block input[type="email"],
+    .form-block input[type="tel"] {
+        padding: 15px 20px;
+    }
+
+    .form-block .submit-btn {
+        padding: 15px 30px;
+        width: auto;
+    }
+}

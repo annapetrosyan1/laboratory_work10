@@ -1,0 +1,141 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cool Company</title>
+    <link rel="stylesheet" href="css/main.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <script src="script.js"></script>
+</head>
+<body>
+    <header id="header" class="header">
+        <div class="container">
+            <img src="img/logo.png" alt="logo" class="logo animate__animated animate__hinge" />
+            <div class="wrapper">
+                <div class="box">
+                    <h1 class="title animate__animated animate__bounce" id="title">
+                        С помощью нас </br>
+                        вы сможете сделать то, о чем
+                    </h1>
+                    <span class="title_span">желаете!</span>
+                    <p class="offer_text">
+                        Наши возможности + опыт позволят Вам 
+                        достичь огромного успеха. Мы верим в вас! 
+                        И знаем это на все 100%. Вас не остановить!
+                    </p>
+                    <a href="#" class="btn">Узнать больше...</a>
+                </div>
+                <img src="img/header-img.png" alt="phone-picture" class="phone-picture"/>
+            </div>
+        </div>
+    </header>
+
+    <section class="expect" id="expect">
+        <div class="container">
+            <h2 class="form-title">Что вам необходимо?</h2>
+            <div class="card-wrapper">
+                <div class="card">
+                    <img src="img/f3.png" alt="first-pic" class="card-pic"/>
+                    <h5 class="card-title">Первый блок</h5>
+                    <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+                </div>
+                <div class="card">
+                    <img src="img/f4.png" alt="second-pic" class="card-pic"/>
+                    <h5 class="card-title">Второй блок</h5>
+                    <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit?</p>
+                </div>
+                <div class="card">
+                    <img src="img/f5.png" alt="third-pic" class="card-pic"/>
+                    <h5 class="card-title">Третий блок</h5>
+                    <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <section class="form-block">
+        <div class="form">
+            <form>
+                <h3 class="form-title">Форма заказа пиццы</h3>
+                <label for="name">
+                    <input type="text" id="name" placeholder="Name" required/>
+                </label></br>
+                <label for="email">
+                    <input type="email" id="mail" placeholder="email" required/>
+                </label></br>
+                <label for="phone">
+                    <input type="tel" id="phone" placeholder="xxx-xxx-xxx" pattern="\+?[0-9\s\-\(\)]+" required/>
+                </label></br>
+                <label for="text">
+                    <input type="text" id="address" placeholder="Адрес" required/>
+                </label></br>
+                <label for="time">
+                    <input type="time" id="deliveryTime" placeholder="Время доставки" required/>
+                </label></br>
+                <label for="pizza">Выберите пиццу:
+                <select id="pizza" name="pizza" required>
+                    <option value="classic">Классическая</option>
+                    <option value="margarita">Маргарита</option>
+                    <option value="pepperoni">Пепперони</option>
+                </select>
+                </label></br>
+                <button type="submit" class="submit-btn">Заказать!</button>
+            </form>
+        </div>
+    </section>
+    <script>
+        const nameInput = document.getElementById('name');
+        nameInput.addEventListener('focus', function() {
+            this.style.backgroundColor = 'lightgreen';
+        });
+
+        nameInput.addEventListener('blur', function() {
+            this.style.backgroundColor = '';
+        });
+
+        document.querySelector('form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+        });
+
+        const pizzaSelect = document.getElementById('pizza');
+        pizzaSelect.addEventListener('focus', function() {
+            this.style.border = '2px solid red';
+        });
+
+        pizzaSelect.addEventListener('blur', function() {
+            this.style.border = '';
+        });
+    </script>
+    <section class="form-block">
+        <div class="form">
+            <form>
+                <h3 class="form-title">Форма заказа обратного звонка</h3>
+                <label for="name">
+                    <input type="text" placeholder="Имя" required/>
+                </label></br>
+                <label for="email">
+                    <input type="email" placeholder="Введите свой E-mail" required/>
+                </label></br>
+                <label for="phone">
+                    <input type="tel" placeholder="+79005553535" pattern="\+?[0-9\s\-\(\)]+" required/>
+                </label></br>
+                <label for="text">
+                    <input type="text" placeholder="Какая тема Вас интересует?" minlength="5" required/>
+                </label></br>
+                <button type="submit" class="submit-btn">Отправить вопрос!</button>
+            </form>
+        </div>
+    </section>
+
+    <section>
+        <footer class="footer">
+            <p class="footer-text animate__animated animate__zoomOutUp">Ⓒ Все на этом сайте защищено</p>
+        </footer>
+    </section>
+    
+</body>
+</html>
